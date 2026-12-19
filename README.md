@@ -2,8 +2,8 @@
 
 你被抽中擔任國民法官。閱讀起訴要旨和證據，向 AI 扮演的證人、被告提問，聽檢察官與辯護人的說明，做出判決。宣判後揭曉台灣真實案件的判決結果、案件始末，以及你錯過的關鍵證詞。
 
-- 線上遊戲：[待補 Render 網址]（第一次開啟約需 1 分鐘喚醒）
-- Colab：上傳 `國民法官模擬器_Colab.ipynb`，「執行階段 → 全部執行」
+- 線上遊戲：https://citizen-judge.onrender.com （第一次開啟約需 1 分鐘喚醒）
+- Colab：[在 Colab 開啟](https://colab.research.google.com/github/cc-c12/citizen-judge/blob/main/%E5%9C%8B%E6%B0%91%E6%B3%95%E5%AE%98%E6%A8%A1%E6%93%AC%E5%99%A8_Colab.ipynb)，「執行階段 → 全部執行」
 
 ## 收錄案件
 

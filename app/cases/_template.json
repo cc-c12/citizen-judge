@@ -1,0 +1,113 @@
+{
+  "_說明": "這是新增案件的範本。複製一份、改檔名（不要底線開頭），把每個欄位換成真實內容。底線開頭的檔案不會被載入。詳見 docs/如何新增案件.md",
+  "id": "my-case",
+  "order": 10,
+  "mode": "guilt",
+  "card_title": "首頁卡片上的案件名稱（不要出現當事人姓名或案件俗稱）",
+  "card_year": "2020",
+  "card_charge": "罪名",
+  "card_teaser": "一兩句吸引人、但不洩漏結果的介紹",
+  "title_full": "宣判後才公開的完整案件名稱",
+  "defendant": "王○○",
+  "forbidden_names": [
+    "當事人真實全名",
+    "名字"
+  ],
+  "spoiler_words": [
+    "會洩漏結果的詞，例如再審、平反"
+  ],
+  "intro": "審判長開庭時的說明：本案爭點是什麼、玩家要特別注意什麼",
+  "indictment": "起訴書的犯罪事實（用代稱，不寫血腥細節）",
+  "sources": [
+    {
+      "id": "S1",
+      "level": "判決書",
+      "title": "○○法院○○年度○字第○號刑事判決",
+      "url": "https://judgment.judicial.gov.tw/..."
+    },
+    {
+      "id": "S2",
+      "level": "主流媒體",
+      "title": "媒體名稱：報導標題（日期）",
+      "url": "https://..."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "自白／證人／物證／鑑定／現場／醫療／法律／事實",
+      "title": "證據名稱",
+      "content": "這項證據客觀上是什麼（不要寫法院最後怎麼認定）",
+      "prosecution": "檢察官的解讀",
+      "defense": "辯護人的解讀",
+      "src": [
+        "S1"
+      ]
+    }
+  ],
+  "witnesses": [
+    {
+      "id": "W1",
+      "name": "證人稱呼",
+      "about": "和案件的關係",
+      "evidence": [
+        "E1"
+      ],
+      "stance": "給 AI 的角色設定：這位證人知道什麼、立場是什麼",
+      "testimony": [
+        {
+          "text": "證人用第一人稱說的一段話（依來源改寫，不可新增來源沒有的事實）",
+          "ev": "E1",
+          "src": "S1",
+          "type": "paraphrase",
+          "topic": "話題名稱（4～8 字，玩家看得到）"
+        },
+        {
+          "text": "關鍵的一段證詞",
+          "ev": "E1",
+          "src": "S1",
+          "type": "paraphrase",
+          "topic": "另一個話題",
+          "key": true,
+          "why": "宣判後，玩家沒問到時顯示：這段證詞為什麼重要"
+        }
+      ]
+    }
+  ],
+  "prosecutor_stance": "給 AI 的檢察官設定：主張什麼、依據哪些證據編號",
+  "defense_stance": "給 AI 的辯護人設定：主張什麼、依據哪些證據編號",
+  "rubric": [
+    {
+      "id": "K1",
+      "point": "評議時應該考慮的重點",
+      "evidence": [
+        "E1"
+      ],
+      "leans": "acquit"
+    }
+  ],
+  "real": {
+    "verdict": "acquit",
+    "headline": "一句話的真實結果",
+    "summary": "真實的審判經過與法院理由",
+    "timeline": [
+      {
+        "date": "2020/01/01",
+        "event": "發生了什麼"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "概念名稱",
+        "text": "說明"
+      }
+    ],
+    "perspectives": [
+      {
+        "who": "誰",
+        "text": "他的觀點",
+        "src": "S2"
+      }
+    ]
+  }
+}

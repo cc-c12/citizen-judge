@@ -1,0 +1,9 @@
+# 金鑰與本機資料：絕對不要上傳
+.env
+data/
+*.db
+# Python 暫存
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
